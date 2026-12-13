@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /ru/go
+Disallow: /go
 
-Sitemap: https://lacazino.github.io/ru/sitemap.xml
+Sitemap: https://lacazino.github.io/sitemap.xml
