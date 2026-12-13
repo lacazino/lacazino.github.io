@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /ru/go
+
+Sitemap: https://lacazino.github.io/ru/sitemap.xml
